@@ -10,6 +10,9 @@ Start exploring an unexplored area for Smalltalk as is the game development. Sma
 ## Target
 Grant the posibility to develop games easily and have fun using Smalltalk!
 
+## Some Use cases
+[[https://github.com/alvarop100/Storm2/logo/UseCases.png|alt=UseCases]]
+
 ## Installation
 Build Chipmunk2D project, for Linux 64bits lib is in libs64 folder. Must put them in same folder as Pharo image.
   
