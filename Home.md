@@ -18,7 +18,7 @@ Grant the posibility to develop games easily and have fun using Smalltalk!
 <img src="images/useCases.png"> 
 
 ## Installation
-Build Chipmunk2D project, for Linux 64bits lib is in libs64 folder. Must put them in same folder as Pharo image.
+Build Chipmunk2D project, for Linux  libs are in libs folder. Must put them in same folder as Pharo image.
   
   - Then open a Playground and evaluate:
 
