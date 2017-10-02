@@ -1,11 +1,11 @@
-# Welcome to the Storm2 wiki!
+# Welcome to the Winter wiki!
 
-## What is Storm2?
+## What is Winter?
 
-Storm2 is the second version of [Storm][] from [Esteban][] . It is a small 2D Game Framework Development using FFI with [Chipmunk2D Physics Engine][].
+Winter is the new and updated version of [Storm][] from [Esteban][] . It is a  2D Game Framework Development using FFI with [Chipmunk2D Physics Engine][].
 
 ## Motivation
-Start exploring an unexplored area for Smalltalk as is the game development. Smalltalk is being used in Desktop and Web system applications, but laks in game development.
+Start exploring an unexplored area for Smalltalk as is the game development. Smalltalk is being used in Desktop and Web system applications, but lacks in game development.
 
 ## Target
 Grant the posibility to develop games easily and have fun using Smalltalk!
@@ -18,14 +18,14 @@ Grant the posibility to develop games easily and have fun using Smalltalk!
 <img src="images/useCases.png"> 
 
 ## Installation
-Build Chipmunk2D project, for Linux  libs are in libs folder. Must put them in same folder as Pharo image.
+Build Chipmunk2D project, for Linux and MacOS libs are in libs folder. Must put them in same folder as Pharo image.
   
   - Then open a Playground and evaluate:
 
 ```smalltalk
 Metacello new
-  baseline: 'Storm';
-  repository: 'github://alvarop100/Storm2:master/source';
+  baseline: 'Winter';
+  repository: 'github://apiorno/Winter:master/source';
   load
 ```
 
