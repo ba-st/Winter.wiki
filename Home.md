@@ -11,7 +11,7 @@ Start exploring an unexplored area for Smalltalk as is the game development. Sma
 Grant the posibility to develop games easily and have fun using Smalltalk!
 
 
-## Arquitecture
+## Architecture
 <img src="images/arquitecture.png"> 
 
 ## Some Use cases
