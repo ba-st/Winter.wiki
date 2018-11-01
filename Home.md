@@ -2,7 +2,7 @@
 
 ## What is Winter?
 
-Winter is the new and updated version of [Storm][] from [Esteban][] . It is a  2D Game Framework Development using FFI with [Chipmunk2D Physics Engine][].
+Winter is the new and updated version of [Storm][] from [Esteban][] . It is a framework to develop games in 2D using Smalltalk.
 
 ## Motivation
 Start exploring an unexplored area for Smalltalk as is the game development. Smalltalk is being used in Desktop, Web system applications and other areas but lacks in game development.
