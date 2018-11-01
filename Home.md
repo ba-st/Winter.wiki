@@ -5,7 +5,7 @@
 Winter is the new and updated version of [Storm][] from [Esteban][] . It is a  2D Game Framework Development using FFI with [Chipmunk2D Physics Engine][].
 
 ## Motivation
-Start exploring an unexplored area for Smalltalk as is the game development. Smalltalk is being used in Desktop and Web system applications, but lacks in game development.
+Start exploring an unexplored area for Smalltalk as is the game development. Smalltalk is being used in Desktop, Web system applications and other areas but lacks in game development.
 
 ## Target
 Grant the posibility to develop games easily and have fun using Smalltalk!
@@ -14,13 +14,11 @@ Grant the posibility to develop games easily and have fun using Smalltalk!
 ## Arquitecture
 <img src="images/arquitecture.png"> 
 
-## Some Use cases
-<img src="images/useCases.png"> 
+
 
 ## Installation
-Build Chipmunk2D project, for Linux and MacOS libs are in libs folder. Must put them in same folder as Pharo image.
   
-  - Then open a Playground and evaluate:
+  - Open a Playground and evaluate:
 
 ```smalltalk
 Metacello new
